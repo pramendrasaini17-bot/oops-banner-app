@@ -1,18 +1,24 @@
-
 /**
  * OOPS Banner App
- * UC2 - Print OOPS in Banner Format
- * @author pramendra saini
- * @version 2.0
+ * UC3 - Print OOPS Banner using String.join() 
+ * @author Pramendra saini
+ * @version 3.0
  */
+
 public class OOPSBannerApp {
     public static void main(String[] args) {
-        System.out.println("   ***  " + "   ***  " + "   ******  " + "   *****  ");
-        System.out.println("  ** ** " + "  ** ** " + "  **   **  " + "  **      ");
-        System.out.println(" **  ** " + " **  ** " + " **   **   " + " **       ");
-        System.out.println(" **  ** " + " **  ** " + " ******    " + "   ***    ");
-        System.out.println(" **  ** " + " **  ** " + " **        " + "      **  ");
-        System.out.println("  ** ** " + "  ** ** " + "  **       " + "      **  ");
-        System.out.println("   ***  " + "   ***  " + "   **      " + "  *****   ");
+
+
+        System.out.println("OOPS");
+
+        System.out.println(String.join("   ***  ","    ***   ","  ******  ","   *****  ");
+        System.out.println(String.join("  **  ** ","  **  ** ","  **   **  "," **      ");
+        System.out.println(String.join(" **    ** ","**    ** "," **   **  "," **      ");
+        System.out.println(String.join(" **    ** ","**    **  ","******     "," ***   ");
+        System.out.println(String.join(" **    ** ","**    **  ","**           ","  ** ");
+        System.out.println(String.join("  **  **   ","**  **   ","**           ","  ** ");
+        System.out.println(String.join("   ***      ","***     ","**        "," *****  ");
+
+
     }
 }
