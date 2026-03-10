@@ -1,15 +1,18 @@
 
 /**
  * OOPS Banner App
- * UC1 - Print OOPS 
- * @author pramendra saini 
- * @version 1.0
+ * UC2 - Print OOPS in Banner Format
+ * @author pramendra saini
+ * @version 2.0
  */
-
 public class OOPSBannerApp {
-
     public static void main(String[] args) {
-
-        System.out.println("OOPS");
+        System.out.println("   ***  " + "   ***  " + "   ******  " + "   *****  ");
+        System.out.println("  ** ** " + "  ** ** " + "  **   **  " + "  **      ");
+        System.out.println(" **  ** " + " **  ** " + " **   **   " + " **       ");
+        System.out.println(" **  ** " + " **  ** " + " ******    " + "   ***    ");
+        System.out.println(" **  ** " + " **  ** " + " **        " + "      **  ");
+        System.out.println("  ** ** " + "  ** ** " + "  **       " + "      **  ");
+        System.out.println("   ***  " + "   ***  " + "   **      " + "  *****   ");
     }
 }
